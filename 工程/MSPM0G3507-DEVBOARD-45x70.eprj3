@@ -1,0 +1,90 @@
+{
+  "name": "MSPM0G3507-DEVBOARD-45x70",
+  "owner_uuid": "5f79ca5b3ad0c83782f0d9942c1227cb",
+  "creator_uuid": "5f79ca5b3ad0c83782f0d9942c1227cb",
+  "created_at": "2026-12-20 13:52:30",
+  "updated_at": "2026-12-20 13:52:30",
+  "modifier_uuid": "5f79ca5b3ad0c83782f0d9942c1227cb",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "bac055add568fae2": {
+        "uuid": "bac055add568fae2",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "1f09a946be38a4bc": {
+        "uuid": "1f09a946be38a4bc",
+        "name": "Schematic1",
+        "board": "bac055add568fae2",
+        "source": "",
+        "version": "1797746024378",
+        "updateTime": 1797746024378
+      }
+    },
+    "sheets": {
+      "ed97218b9865ca44": {
+        "uuid": "ed97218b9865ca44",
+        "title": "主控 MSPM0G3507",
+        "schematic_uuid": "1f09a946be38a4bc",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797745996386",
+        "updateTime": 1797745996386
+      },
+      "506b61b21f4d488f": {
+        "uuid": "506b61b21f4d488f",
+        "title": "扩展通信接口",
+        "schematic_uuid": "1f09a946be38a4bc",
+        "zIndex": 1.3333333,
+        "source": "",
+        "version": "1797746023588",
+        "updateTime": 1797746023588
+      },
+      "1eddd4ddc04f0e5a": {
+        "uuid": "1eddd4ddc04f0e5a",
+        "title": "电源、USB 与基准",
+        "schematic_uuid": "1f09a946be38a4bc",
+        "zIndex": 1.6666666,
+        "source": "",
+        "version": "1797746024378",
+        "updateTime": 1797746024378
+      }
+    },
+    "pcbs": {
+      "9fb834d8a928f889": {
+        "uuid": "9fb834d8a928f889",
+        "title": "PCB1",
+        "board": "bac055add568fae2",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797772809036",
+        "updateTime": 1797772809036
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "5f79ca5b3ad0c83782f0d9942c1227cb"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}
